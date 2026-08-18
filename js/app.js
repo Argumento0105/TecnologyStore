@@ -1,0 +1,1 @@
+console.log("Technology Store iniciado correctamente");
