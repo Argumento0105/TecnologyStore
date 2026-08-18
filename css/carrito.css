@@ -1,0 +1,618 @@
+/* =========================
+   ENCABEZADO DEL CARRITO
+========================= */
+
+.carrito-header {
+
+    background: #1e3a8a;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 60px 20px;
+
+}
+
+
+.carrito-header h1 {
+
+    font-size: 42px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.carrito-header p {
+
+    font-size: 18px;
+
+}
+
+
+
+/* =========================
+   CONTENEDOR
+========================= */
+
+.carrito-container {
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 30px;
+
+    padding: 60px 8%;
+
+    background: #f4f6f8;
+
+    min-height: 500px;
+
+}
+
+
+
+/* =========================
+   PRODUCTOS
+========================= */
+
+.carrito-productos {
+
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 30px;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.08);
+
+}
+
+
+.carrito-titulo {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+
+}
+
+
+.carrito-titulo h2 {
+
+    font-size: 24px;
+
+}
+
+
+.btn-vaciar {
+
+    border: none;
+
+    background: #fee2e2;
+
+    color: #dc2626;
+
+    padding: 10px 15px;
+
+    border-radius: 7px;
+
+    cursor: pointer;
+
+}
+
+
+.btn-vaciar:hover {
+
+    background: #fecaca;
+
+}
+
+
+
+/* =========================
+   PRODUCTO DEL CARRITO
+========================= */
+
+.item-carrito {
+
+    display: grid;
+
+    grid-template-columns:
+        100px 1fr auto;
+
+    gap: 20px;
+
+    align-items: center;
+
+    padding: 20px 0;
+
+    border-bottom: 1px solid #ddd;
+
+}
+
+
+.item-imagen {
+
+    width: 100px;
+
+    height: 100px;
+
+    background: #eef2ff;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 45px;
+
+}
+
+
+.item-info h3 {
+
+    margin-bottom: 8px;
+
+    font-size: 18px;
+
+}
+
+
+.item-info p {
+
+    color: #666;
+
+    font-size: 14px;
+
+}
+
+
+.item-precio {
+
+    color: #111827;
+
+    font-weight: bold;
+
+    margin-top: 8px;
+
+}
+
+
+
+/* =========================
+   CANTIDAD
+========================= */
+
+.cantidad {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 15px;
+
+}
+
+
+.btn-cantidad {
+
+    width: 32px;
+
+    height: 32px;
+
+    border: none;
+
+    background: #e5e7eb;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+}
+
+
+.btn-cantidad:hover {
+
+    background: #d1d5db;
+
+}
+
+
+.cantidad span {
+
+    min-width: 25px;
+
+    text-align: center;
+
+    font-weight: bold;
+
+}
+
+
+
+/* =========================
+   SUBTOTAL
+========================= */
+
+.item-subtotal {
+
+    text-align: right;
+
+}
+
+
+.item-subtotal strong {
+
+    display: block;
+
+    font-size: 18px;
+
+    margin-bottom: 12px;
+
+}
+
+
+.btn-eliminar {
+
+    border: none;
+
+    background: transparent;
+
+    color: #dc2626;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+}
+
+
+.btn-eliminar:hover {
+
+    text-decoration: underline;
+
+}
+
+
+
+/* =========================
+   CARRITO VACÍO
+========================= */
+
+.carrito-vacio {
+
+    text-align: center;
+
+    padding: 70px 20px;
+
+}
+
+
+.carrito-vacio-icono {
+
+    font-size: 70px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.carrito-vacio h2 {
+
+    margin-bottom: 10px;
+
+}
+
+
+.carrito-vacio p {
+
+    color: #666;
+
+    margin-bottom: 25px;
+
+}
+
+
+.btn-comprar {
+
+    display: inline-block;
+
+    background: #00a8ff;
+
+    color: white;
+
+    padding: 13px 25px;
+
+    border-radius: 7px;
+
+    text-decoration: none;
+
+}
+
+
+.btn-comprar:hover {
+
+    background: #0086cc;
+
+}
+
+
+
+/* =========================
+   RESUMEN
+========================= */
+
+.resumen {
+
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 30px;
+
+    height: fit-content;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.08);
+
+}
+
+
+.resumen h2 {
+
+    margin-bottom: 25px;
+
+    font-size: 24px;
+
+}
+
+
+.resumen-linea {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 18px;
+
+    color: #555;
+
+}
+
+
+.resumen hr {
+
+    border: none;
+
+    border-top: 1px solid #ddd;
+
+    margin: 20px 0;
+
+}
+
+
+.resumen-total {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    font-size: 21px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.resumen-total strong {
+
+    font-size: 26px;
+
+    color: #111827;
+
+}
+
+
+
+/* =========================
+   BOTÓN PEDIDO
+========================= */
+
+.btn-pedido {
+
+    width: 100%;
+
+    border: none;
+
+    background: #16a34a;
+
+    color: white;
+
+    padding: 15px;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+}
+
+
+.btn-pedido:hover {
+
+    background: #15803d;
+
+}
+
+
+.btn-pedido:disabled {
+
+    background: #9ca3af;
+
+    cursor: not-allowed;
+
+}
+
+
+
+/* =========================
+   SEGUIR COMPRANDO
+========================= */
+
+.seguir-comprando {
+
+    display: block;
+
+    text-align: center;
+
+    margin-top: 20px;
+
+    color: #2563eb;
+
+    text-decoration: none;
+
+}
+
+
+.seguir-comprando:hover {
+
+    text-decoration: underline;
+
+}
+
+
+
+/* =========================
+   SEGURIDAD
+========================= */
+
+.seguridad {
+
+    margin-top: 25px;
+
+    padding-top: 20px;
+
+    border-top: 1px solid #ddd;
+
+    line-height: 2;
+
+    color: #666;
+
+    font-size: 14px;
+
+}
+
+
+
+/* =========================
+   CONTADOR
+========================= */
+
+#contador-carrito {
+
+    display: inline-flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    min-width: 20px;
+
+    height: 20px;
+
+    background: #ef4444;
+
+    color: white;
+
+    border-radius: 50%;
+
+    font-size: 12px;
+
+    padding: 2px;
+
+}
+
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+    .carrito-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .carrito-container {
+
+        padding: 30px 5%;
+
+    }
+
+
+    .carrito-titulo {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+    }
+
+
+    .item-carrito {
+
+        grid-template-columns: 80px 1fr;
+
+    }
+
+
+    .item-imagen {
+
+        width: 80px;
+
+        height: 80px;
+
+        font-size: 35px;
+
+    }
+
+
+    .item-subtotal {
+
+        grid-column: 1 / -1;
+
+        text-align: left;
+
+        padding-left: 100px;
+
+    }
+
+}

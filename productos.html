@@ -22,7 +22,13 @@
         <nav>
             <a href="index.html">Inicio</a>
             <a href="productos.html">Productos</a>
-            <a href="#">Carrito 🛒</a>
+<a href="carrito.html" class="carrito-link">
+    Carrito 🛒
+
+    <span id="contador-carrito">
+        0
+    </span>
+</a>
             <a href="#">Pedidos</a>
         </nav>
 
@@ -72,9 +78,12 @@
                         Stock: 10 unidades
                     </p>
 
-                    <button class="btn-carrito">
-                        Agregar al carrito
-                    </button>
+<button
+    class="btn-carrito"
+    onclick="agregarAlCarrito(1)"
+>
+    🛒 Agregar al carrito
+</button>
 
                 </div>
 
@@ -109,9 +118,12 @@
                         Stock: 5 unidades
                     </p>
 
-                    <button class="btn-carrito">
-                        Agregar al carrito
-                    </button>
+<button
+    class="btn-carrito"
+    onclick="agregarAlCarrito(2)"
+>
+    🛒 Agregar al carrito
+</button>
 
                 </div>
 
@@ -146,9 +158,12 @@
                         Stock: 15 unidades
                     </p>
 
-                    <button class="btn-carrito">
-                        Agregar al carrito
-                    </button>
+<button
+    class="btn-carrito"
+    onclick="agregarAlCarrito(3)"
+>
+    🛒 Agregar al carrito
+</button>
 
                 </div>
 
@@ -183,9 +198,12 @@
                         Stock: 20 unidades
                     </p>
 
-                    <button class="btn-carrito">
-                        Agregar al carrito
-                    </button>
+<button
+    class="btn-carrito"
+    onclick="agregarAlCarrito(4)"
+>
+    🛒 Agregar al carrito
+</button>
 
                 </div>
 
@@ -219,10 +237,12 @@
                     <p class="stock">
                         Stock: 12 unidades
                     </p>
-
-                    <button class="btn-carrito">
-                        Agregar al carrito
-                    </button>
+<button
+    class="btn-carrito"
+    onclick="agregarAlCarrito(5)"
+>
+    🛒 Agregar al carrito
+</button>
 
                 </div>
 
@@ -256,10 +276,12 @@
                     <p class="stock">
                         Stock: 7 unidades
                     </p>
-
-                    <button class="btn-carrito">
-                        Agregar al carrito
-                    </button>
+<button
+    class="btn-carrito"
+    onclick="agregarAlCarrito(6)"
+>
+    🛒 Agregar al carrito
+</button>
 
                 </div>
 
@@ -294,9 +316,12 @@
                         Stock: 25 unidades
                     </p>
 
-                    <button class="btn-carrito">
-                        Agregar al carrito
-                    </button>
+<button
+    class="btn-carrito"
+    onclick="agregarAlCarrito(7)"
+>
+    🛒 Agregar al carrito
+</button>
 
                 </div>
 
@@ -330,11 +355,12 @@
                     <p class="stock">
                         Stock: 18 unidades
                     </p>
-
-                    <button class="btn-carrito">
-                        Agregar al carrito
-                    </button>
-
+<button
+    class="btn-carrito"
+    onclick="agregarAlCarrito(8)"
+>
+    🛒 Agregar al carrito
+</button>
                 </div>
 
             </article>
@@ -355,7 +381,7 @@
         </p>
 
     </footer>
-
+<script src="js/productos.js"></script>
 </body>
 
 </html>
