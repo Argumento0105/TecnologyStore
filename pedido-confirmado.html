@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Pedido confirmado | Technology Store</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+
+        .confirmacion {
+            min-height: 600px;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            padding: 60px 20px;
+
+            background: #f4f6f8;
+        }
+
+
+        .confirmacion-card {
+            width: 100%;
+
+            max-width: 650px;
+
+            background: white;
+
+            padding: 45px;
+
+            border-radius: 15px;
+
+            text-align: center;
+
+            box-shadow:
+                0 10px 30px
+                rgba(0,0,0,0.1);
+        }
+
+
+        .check {
+            font-size: 80px;
+
+            margin-bottom: 20px;
+        }
+
+
+        .confirmacion-card h1 {
+            color: #16a34a;
+
+            margin-bottom: 15px;
+        }
+
+
+        #numero-pedido {
+            display: inline-block;
+
+            padding: 10px 20px;
+
+            background: #eff6ff;
+
+            color: #2563eb;
+
+            border-radius: 8px;
+
+            font-weight: bold;
+
+            margin: 15px 0 25px;
+        }
+
+
+        .datos-pedido {
+            text-align: left;
+
+            padding: 20px;
+
+            background: #f8fafc;
+
+            border-radius: 10px;
+
+            margin-bottom: 25px;
+
+            line-height: 1.8;
+        }
+
+
+        .btn-inicio {
+            display: inline-block;
+
+            padding: 14px 25px;
+
+            background: #2563eb;
+
+            color: white;
+
+            text-decoration: none;
+
+            border-radius: 8px;
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <header class="navbar">
+
+        <div class="logo">
+            Technology<span>Store</span>
+        </div>
+
+        <nav>
+
+            <a href="index.html">
+                Inicio
+            </a>
+
+            <a href="productos.html">
+                Productos
+            </a>
+
+            <a href="carrito.html">
+                🛒 Carrito
+            </a>
+
+            <a href="pedidos.html">
+                📦 Pedidos
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <main class="confirmacion">
+
+        <div class="confirmacion-card">
+
+            <div class="check">
+                ✅
+            </div>
+
+            <h1>
+                ¡Pedido confirmado!
+            </h1>
+
+            <p>
+                Gracias por comprar en
+                Technology Store.
+            </p>
+
+
+            <div id="numero-pedido">
+                Pedido
+            </div>
+
+
+            <div
+                id="datos-pedido"
+                class="datos-pedido"
+            >
+            </div>
+
+
+            <a
+                href="index.html"
+                class="btn-inicio"
+            >
+                🏠 Volver al inicio
+            </a>
+
+        </div>
+
+    </main>
+
+
+
+    <footer>
+
+        <p>
+            © 2026 Technology Store
+        </p>
+
+    </footer>
+
+
+
+    <script>
+
+        const pedido =
+            JSON.parse(
+                localStorage.getItem(
+                    "technologyStorePedido"
+                )
+            );
+
+
+        if (!pedido) {
+
+            document.getElementById(
+                "datos-pedido"
+            ).innerHTML = `
+                No existe un pedido reciente.
+            `;
+
+        } else {
+
+            document.getElementById(
+                "numero-pedido"
+            ).textContent =
+                pedido.numero;
+
+
+            document.getElementById(
+                "datos-pedido"
+            ).innerHTML = `
+
+                <strong>
+                    Cliente:
+                </strong>
+
+                ${pedido.cliente.nombre}
+                ${pedido.cliente.apellido}
+
+                <br>
+
+
+                <strong>
+                    Fecha:
+                </strong>
+
+                ${pedido.fecha}
+
+                <br>
+
+
+                <strong>
+                    Teléfono:
+                </strong>
+
+                ${pedido.cliente.telefono}
+
+                <br>
+
+
+                <strong>
+                    Entrega:
+                </strong>
+
+                ${pedido.entrega.ciudad},
+                ${pedido.entrega.departamento}
+
+                <br>
+
+
+                <strong>
+                    Pago:
+                </strong>
+
+                ${pedido.pago}
+
+                <br>
+
+
+                <strong>
+                    Total:
+                </strong>
+
+                Bs.
+                ${pedido.total.toLocaleString(
+                    "es-BO"
+                )}
+
+                <br>
+
+
+                <strong>
+                    Estado:
+                </strong>
+
+                ${pedido.estado}
+
+            `;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
