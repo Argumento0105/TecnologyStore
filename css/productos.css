@@ -1,0 +1,187 @@
+.productos-header {
+    background: #1e3a8a;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 60px 20px;
+}
+
+.productos-header h1 {
+    font-size: 42px;
+
+    margin-bottom: 15px;
+}
+
+.productos-header p {
+    font-size: 18px;
+}
+
+
+/* CONTENEDOR */
+
+.productos {
+    padding: 60px 8%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 30px;
+
+    background: #f4f6f8;
+}
+
+
+/* TARJETA */
+
+.producto {
+    background: white;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.10);
+
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+}
+
+
+/* IMAGEN */
+
+.producto-imagen {
+    height: 200px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: #eef2ff;
+
+    font-size: 80px;
+}
+
+
+/* INFORMACIÓN */
+
+.producto-info {
+    padding: 25px;
+}
+
+.categoria {
+    display: inline-block;
+
+    background: #e0f2fe;
+
+    color: #0369a1;
+
+    padding: 6px 10px;
+
+    border-radius: 5px;
+
+    font-size: 13px;
+
+    margin-bottom: 12px;
+}
+
+.producto-info h2 {
+    font-size: 20px;
+
+    margin-bottom: 12px;
+}
+
+.producto-info p {
+    color: #666;
+
+    line-height: 1.5;
+}
+
+
+/* PRECIO */
+
+.producto-precio {
+    color: #111827;
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    margin: 18px 0 8px;
+}
+
+
+/* STOCK */
+
+.stock {
+    font-size: 14px;
+
+    color: #16a34a !important;
+
+    margin-bottom: 18px;
+}
+
+
+/* BOTÓN */
+
+.btn-carrito {
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #00a8ff;
+
+    color: white;
+
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+.btn-carrito:hover {
+    background: #0086cc;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+
+    .productos {
+        grid-template-columns:
+            repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width: 800px) {
+
+    .productos {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .productos {
+        grid-template-columns: 1fr;
+
+        padding: 40px 5%;
+    }
+
+}
